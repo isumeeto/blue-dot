@@ -1,0 +1,7 @@
+project_id = "blue-dot"
+
+[functions.career-directions]
+verify_jwt = true
+
+[functions.career-chat]
+verify_jwt = true
