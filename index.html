@@ -269,6 +269,32 @@
             z-index: -1
         }
     </style>
+<style>
+#screen-chat,#screen-explore{font-family:'DM Sans',Inter,sans-serif;color:#17263f}#screen-chat .wrap,#screen-explore .wrap{width:min(1160px,calc(100% - 40px));margin:0 auto}#screen-chat .chat-wrap{max-width:900px}#screen-chat .page-heading,#screen-explore .page-heading{margin:4px 0 25px}#screen-chat .eyebrow,#screen-explore .eyebrow{color:#365f9d;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.13em}#screen-chat .page-heading h1,#screen-explore .page-heading h1{font:800 clamp(29px,4vw,36px)/1.15 Manrope,sans-serif;margin:8px 0;color:#17263f}#screen-chat .page-heading p,#screen-explore .page-heading p{color:#6d7a91;line-height:1.6}#screen-chat .chat-card{height:min(690px,calc(100vh - 225px));min-height:470px;display:flex;flex-direction:column;overflow:hidden;background:#fff;border:1px solid #e1e8f2;border-radius:26px;box-shadow:0 20px 60px #25427017}#screen-chat .chat-head{padding:17px 21px;display:flex;align-items:center;gap:12px;border-bottom:1px solid #edf0f5}#screen-chat .guide-avatar{width:41px;height:41px;border-radius:15px;background:#e5eefb;color:#365f9d;display:grid;place-items:center}#screen-chat .chat-head small{display:block;color:#6d7a91;margin-top:3px}#screen-chat .online{width:8px;height:8px;border-radius:50%;background:#61ad83;display:inline-block;margin-right:5px}#screen-chat .chat-history{flex:1;overflow:auto;padding:24px;display:flex;flex-direction:column;gap:15px}#screen-chat .bubble-row{display:flex;gap:9px;max-width:82%;align-items:flex-end}#screen-chat .bubble-row.user{align-self:flex-end;flex-direction:row-reverse}#screen-chat .bubble{padding:13px 16px;border-radius:18px 18px 18px 5px;background:#eff3f9;color:#34435c;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}#screen-chat .bubble-row.user .bubble{background:#365f9d;color:#fff;border-radius:18px 18px 5px 18px}#screen-chat .bubble-avatar{flex:0 0 28px;width:28px;height:28px;display:grid;place-items:center;border-radius:10px;background:#e4edf9;color:#365f9d}#screen-chat .chat-composer{border-top:1px solid #edf0f5;padding:15px 17px 13px}#screen-chat .composer-row,#screen-explore .explore-input-row{display:flex;align-items:flex-end;gap:10px}#screen-chat .composer-row textarea,#screen-explore .explore-input-row textarea{flex:1;resize:vertical;min-height:48px;max-height:150px;border:1px solid #e1e8f2;border-radius:15px;padding:13px 14px;background:#fbfcfe;line-height:1.45}#screen-chat .send-btn,#screen-explore .send-btn,#screen-explore .mic-btn{flex:0 0 48px;width:48px;height:48px;border:0;border-radius:15px;background:#365f9d;color:#fff;display:grid;place-items:center}#screen-explore .mic-btn{background:#edf2fa;color:#365f9d}#screen-chat .chat-hint,#screen-explore .privacy-note{font-size:11px;color:#8792a3;margin-top:9px;text-align:center}#screen-chat .prompt-row{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}#screen-chat .chip{border:1px solid #dce5f2;border-radius:99px;background:#fff;color:#53647e;padding:9px 13px}#screen-chat .chat-explore-cta{margin-top:14px;padding:18px 20px;border:1px solid #dbe6f6;background:#edf3fc;border-radius:20px;display:flex;align-items:center;justify-content:space-between;gap:16px}#screen-chat .chat-explore-cta strong,#screen-chat .chat-explore-cta span{display:block}#screen-chat .chat-explore-cta span{color:#6d7a91;font-size:14px;margin-top:4px}#screen-chat .btn,#screen-explore .btn{border:0;border-radius:14px;padding:12px 17px;background:#365f9d;color:#fff;font-weight:700;display:inline-flex;align-items:center;gap:8px;cursor:pointer}#screen-explore .explore-composer,#screen-explore .idea-card{background:#fff;border:1px solid #e1e8f2;border-radius:22px;padding:20px;box-shadow:0 12px 36px #25427010}#screen-explore .explore-label{display:block;font-weight:700;margin-bottom:10px}#screen-explore .examples-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:28px 0 8px}#screen-explore .examples-heading h2{font:700 23px Manrope,sans-serif;margin:5px 0}#screen-explore .status-line{color:#6d7a91;font-size:14px;min-height:24px}#screen-explore .idea-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;margin-top:14px}#screen-explore .idea-card{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-height:250px}#screen-explore .idea-card h2{font:700 19px Manrope,sans-serif;margin:0}#screen-explore .idea-card p,#screen-explore .idea-details span{color:#6d7a91;line-height:1.55;margin:0}#screen-explore .idea-icon{color:#365f9d;background:#eaf1fb;border-radius:13px;padding:8px}#screen-explore .idea-tag{font-size:11px;color:#365f9d;text-transform:uppercase;letter-spacing:.1em;font-weight:700}#screen-explore .idea-details{display:grid;gap:4px;font-size:13px;margin-top:auto}#screen-explore .idea-save-btn{width:100%;border:1px solid #d5e1f1;border-radius:13px;padding:10px;background:#f4f7fc;color:#365f9d;font-weight:700;cursor:pointer}#screen-chat .hidden,#screen-explore .hidden{display:none!important}
+#screen-plan .week-plan-card{background:#fff;border:1px solid #dddfe7;border-radius:22px;padding:20px;box-shadow:0 10px 34px #375f9710}#screen-plan .week-plan-day{display:grid;grid-template-columns:60px 1fr;gap:16px;align-items:start}#screen-plan .week-plan-day+.week-plan-day{border-top:1px solid #e6e9ef;padding-top:18px;margin-top:18px}#screen-plan .week-plan-number{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:#eaf1fb;color:#365f9d;font-weight:700}#screen-plan .youtube-link{color:#365f9d;font-weight:600;text-decoration:underline;text-underline-offset:3px}#screen-plan .plan-generate-btn{background:#375f97;color:#fff;border:0;border-radius:999px;padding:12px 22px;font-weight:600}#screen-plan .plan-generate-btn:disabled{opacity:.6;cursor:wait}
+#bottom-nav .mobile-nav-btn{border:0;background:transparent;color:#536478;display:grid;justify-items:center;gap:3px;padding:6px 3px;border-radius:12px;font-size:10px;min-width:48px}#bottom-nav .mobile-nav-btn .material-symbols-outlined{font-size:20px}#bottom-nav .mobile-nav-btn.nav-active{color:#1b477d;background:#d5e3ff}
+@media(max-width:760px){#screen-chat .wrap,#screen-explore .wrap{width:min(100% - 24px,680px)}#screen-chat .chat-card{height:calc(100dvh - 230px);min-height:390px}#screen-chat .chat-history{padding:16px 12px}#screen-chat .bubble-row{max-width:95%}#screen-chat .chat-explore-cta,#screen-explore .examples-heading{align-items:flex-start;flex-direction:column}#screen-explore .idea-grid{grid-template-columns:1fr}#screen-plan .week-plan-day{grid-template-columns:46px 1fr;gap:12px}#screen-plan .week-plan-number{width:42px;height:42px}#bottom-nav .mobile-nav-btn{min-width:0;flex:1;font-size:9px}}
+</style>
+<style>
+#screen-explore .explore-prompt-head{display:flex;align-items:center;justify-content:space-between;gap:12px}#screen-explore .chip{border:1px solid #d5e1f1;border-radius:999px;background:#f4f7fc;color:#365f9d;padding:9px 14px;font-weight:600;cursor:pointer}
+#screen-plan .form-message,#screen-log .form-message,#screen-pulse .form-message{display:block;padding:12px 14px;border-radius:12px;font-size:14px;line-height:1.5}#screen-plan .form-message.error,#screen-log .form-message.error,#screen-pulse .form-message.error{background:#fff0ef;color:#a3403b}#screen-plan .form-message.success,#screen-log .form-message.success,#screen-pulse .form-message.success{background:#eaf6ef;color:#37724d}
+</style>
+<style>
+/* Calm, focused account-entry screen. */
+#screen-auth .auth-card{max-width:460px;padding:30px;background:rgba(255,255,255,.94);border:1px solid #e1e8f2;border-radius:28px;box-shadow:0 24px 70px rgba(37,66,112,.12)}
+#screen-auth .auth-welcome{text-align:center;padding:4px 8px 14px}
+#screen-auth .auth-mark{width:54px;height:54px;margin:0 auto 14px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(145deg,#dceaff,#eef4ff);color:#365f9d}
+#screen-auth .auth-welcome h1{font:800 30px/1.15 Manrope,Inter,sans-serif;letter-spacing:-.035em;color:#17263f;margin:0}
+#screen-auth .auth-welcome p{color:#6d7a91;line-height:1.55;margin:9px auto 0;max-width:330px}
+#screen-auth .auth-tabs{padding:5px;background:#f1f5fb;border:0;border-radius:14px;margin:4px 0 10px}
+#screen-auth .auth-tabs button{border:0!important;border-radius:10px;padding:10px;color:#66748c!important}
+#screen-auth .auth-tabs button.active{background:#fff;color:#365f9d!important;box-shadow:0 2px 8px #25427018}
+#screen-auth form label{font-size:13px;font-weight:650;color:#394966}
+#screen-auth form input{min-height:48px;border-radius:13px;background:#fbfcff;border-color:#dce4ef;padding-inline:14px}
+#screen-auth form input:focus{border-color:#527db7;box-shadow:0 0 0 3px #527db71b}
+#screen-auth form button[type=submit]{min-height:50px;border-radius:14px;font-size:15px;font-weight:700}
+@media(max-width:520px){#screen-auth .auth-card{padding:22px 18px;border-radius:22px}#screen-auth .auth-welcome h1{font-size:27px}}
+</style>
 </head>
 
 <body class="bg-background text-on-background font-body-md min-h-screen flex flex-col overflow-x-hidden">
@@ -282,19 +308,13 @@
                 <span class="material-symbols-outlined">arrow_back</span>
             </button>
             <div class="font-display text-headline-md font-semibold text-primary cursor-pointer nav-link"
-                data-screen="onboarding">Blue Dot</div>
+                data-screen="guide">Blue Dot</div>
         </div>
-        <nav class="hidden md:flex items-center gap-6" id="desktop-nav">
-            <a class="nav-link font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors pb-1 cursor-pointer"
-                data-screen="direction">Direction</a>
-            <a class="nav-link font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors pb-1 cursor-pointer"
-                data-screen="plan">Plan</a>
-            <a class="nav-link font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors pb-1 cursor-pointer"
-                data-screen="log">Log</a>
-            <a class="nav-link font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors pb-1 cursor-pointer"
-                data-screen="pulse">Pulse</a>
-            <a class="nav-link font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors pb-1 cursor-pointer"
-                data-screen="journey">Journey</a>
+        <nav class="hidden md:flex items-center gap-6" id="desktop-nav" aria-label="Main navigation">
+            <button type="button" class="nav-link font-label-md text-label-md text-on-surface-variant pb-1" data-screen="chat">Chat</button>
+            <button type="button" class="nav-link font-label-md text-label-md text-on-surface-variant pb-1" data-screen="explore">Explore</button>
+            <button type="button" class="nav-link font-label-md text-label-md text-on-surface-variant pb-1" data-screen="plan">My plan</button>
+            <button type="button" class="nav-link font-label-md text-label-md text-on-surface-variant pb-1" data-screen="log">Daily log</button><button type="button" class="nav-link font-label-md text-label-md text-on-surface-variant px-3 py-2 rounded-full" data-screen="pulse">Weekly pulse</button><button type="button" class="nav-link font-label-md text-label-md text-on-surface-variant px-3 py-2 rounded-full" data-screen="journey">Journey</button>
         </nav>
         <button id="btn-profile"
             class="text-primary hover:text-white transition-colors p-2 rounded-full hover:bg-primary flex items-center gap-1"
@@ -305,64 +325,18 @@
     </header>
     <main class="flex-grow w-full pt-16 pb-24 md:pb-0" id="screens-wrapper">
         <!-- SCREEN 1: ONBOARDING -->
-        <div class="screen active" id="screen-onboarding">
-            <div class="absolute inset-0 pointer-events-none overflow-hidden">
-                <div class="blob-1"></div>
-                <div class="blob-2"></div>
-            </div>
-            <div class="flex flex-col items-center gap-stack-sm px-margin-mobile pt-8 pb-4">
-                <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Your
-                    Reflection Space</span>
-                <div class="w-full max-w-[400px] h-1 bg-surface-container-high rounded-full overflow-hidden opacity-50">
-                    <div class="h-full bg-primary rounded-full" style="width:14%"></div>
-                </div>
-                <span class="font-label-sm text-label-sm text-on-surface-variant">Taking the first step...</span>
-            </div>
-            <div
-                class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-md flex flex-col items-center justify-center min-h-[70vh]">
-                <div class="w-full max-w-[600px] flex flex-col gap-stack-md anim-fade-in-up">
-                    <div
-                        class="flex flex-col items-center justify-center gap-stack-sm mb-stack-sm opacity-0 anim-fade-in delay-200">
-                        <div
-                            class="w-28 h-28 rounded-full bg-primary-fixed flex items-center justify-center shadow-[0_8px_40px_rgba(55,95,151,0.15)]">
-                            <span class="material-symbols-outlined filled-icon text-primary"
-                                style="font-size:56px;">trip_origin</span>
-                        </div>
-                        <p class="font-body-lg text-body-lg text-on-surface-variant text-center max-w-[480px]">
-                            Welcome to Blue Dot. I am here to gently guide you toward a path that truly resonates with
-                            who you are.
-                        </p>
-                    </div>
-                    <div class="flex flex-col gap-stack-sm w-full">
-                        <h2 class="font-display text-headline-md text-on-surface text-center mb-base tracking-tight">
-                            Tell us about your current situation.</h2>
-                        <textarea id="current-situation"
-                            class="w-full bg-surface-container-lowest border border-outline-variant rounded-2xl p-stack-md font-body-lg text-body-lg text-on-surface placeholder-on-surface-variant/50 focus:ring-0 focus:border-primary focus:outline-none transition-colors resize-none shadow-[0_8px_30px_rgb(55,95,151,0.04)]"
-                            placeholder="I am currently feeling..." rows="4"></textarea>
-                    </div>
-                    <div class="flex justify-end items-center mt-stack-sm w-full">
-                        <button id="btn-save-context"
-                            class="nav-link bg-primary text-white font-label-md text-label-md rounded-full px-8 py-3 shadow-[0_4px_20px_rgb(55,95,151,0.2)] hover:bg-on-primary-fixed-variant hover:text-white active:scale-95 transition-all flex items-center gap-2 group"
-                            data-screen="direction">
-                            Continue <span
-                                class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
-                        </button>
-                    </div>
-                    <div class="flex justify-center mt-base">
-                        <button
-                            class="nav-link font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline transition-all"
-                            data-screen="direction">Maybe later</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- SCREEN: AUTH (Login / Sign Up) -->
+        <div class="screen active" id="screen-guide"><div class="absolute inset-0 pointer-events-none overflow-hidden"><div class="blob-1"></div><div class="blob-2"></div></div><div class="flex flex-col items-center gap-stack-sm px-margin-mobile pt-8 pb-4"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">A calmer way to explore what is next</span><div class="w-full max-w-[400px] h-1 bg-surface-container-high rounded-full overflow-hidden opacity-50"><div class="h-full bg-primary rounded-full" style="width:14%"></div></div><span class="font-label-sm text-label-sm text-on-surface-variant">Start with what interests you</span></div><div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-md flex flex-col items-center justify-center min-h-[70vh]"><div class="w-full max-w-[760px] flex flex-col gap-stack-md anim-fade-in-up"><div class="flex flex-col items-center justify-center gap-stack-sm mb-stack-sm"><div class="w-24 h-24 rounded-full bg-primary-fixed flex items-center justify-center shadow-[0_8px_40px_rgba(55,95,151,0.15)]"><span class="material-symbols-outlined filled-icon text-primary" style="font-size:48px;">trip_origin</span></div><p class="font-body-lg text-body-lg text-on-surface-variant text-center max-w-[560px]">Welcome to Blue Dot. Explore interests, try a small activity, and notice what feels right for you. You do not need to have your whole future figured out.</p></div><h1 class="font-display text-headline-lg md:text-display text-on-surface text-center tracking-tight">Your next step can be small.</h1><div class="grid md:grid-cols-3 gap-4"><article class="glass-card rounded-2xl p-5"><span class="material-symbols-outlined text-primary">forum</span><h2 class="font-headline-md text-headline-md mt-2">Talk it through</h2><p class="font-body-md text-body-md text-on-surface-variant mt-2">Share what you enjoy or what you are unsure about.</p></article><article class="glass-card rounded-2xl p-5"><span class="material-symbols-outlined text-primary">explore</span><h2 class="font-headline-md text-headline-md mt-2">Explore a few paths</h2><p class="font-body-md text-body-md text-on-surface-variant mt-2">Get ideas based on what you tell Slime AI.</p></article><article class="glass-card rounded-2xl p-5"><span class="material-symbols-outlined text-primary">event_note</span><h2 class="font-headline-md text-headline-md mt-2">Try one small step</h2><p class="font-body-md text-body-md text-on-surface-variant mt-2">Build a flexible week, then reflect on what you learn.</p></article></div><div class="flex justify-center pt-2"><button class="nav-link bg-primary text-white font-label-md text-label-md rounded-full px-8 py-3 shadow-md hover:bg-on-primary-fixed-variant active:scale-95 transition-all flex items-center gap-2" data-screen="auth">Get started <span class="material-symbols-outlined text-[18px]">arrow_forward</span></button></div></div></div></div>
         <div class="screen" id="screen-auth">
             <div
                 class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-md flex flex-col items-center justify-center min-h-[70vh]">
                 <div id="auth-forms-container"
-                    class="glass-card w-full max-w-[400px] rounded-2xl p-stack-md flex flex-col gap-stack-sm anim-fade-in-up">
-                    <div class="flex border-b border-outline-variant mb-4">
+                    class="glass-card auth-card w-full rounded-2xl p-stack-md flex flex-col gap-stack-sm anim-fade-in-up">
+                    <div class="auth-welcome">
+                        <span class="auth-mark material-symbols-outlined">trip_origin</span>
+                        <h1>Your space to explore</h1>
+                        <p>Sign in to continue your plans, or create an account to get started.</p>
+                    </div>
+                    <div class="auth-tabs flex border-b border-outline-variant mb-4">
                         <button id="tab-login"
                             class="flex-1 py-2 font-label-md text-label-md text-primary border-b-2 border-primary transition-colors">Log
                             In</button>
@@ -377,16 +351,16 @@
                             class="hidden font-label-sm text-error bg-error-container text-on-error-container p-3 rounded-lg">
                         </div>
                         <div class="flex flex-col gap-2">
-                            <label class="font-label-sm text-label-sm text-on-surface-variant">Email</label>
+                            <label for="login-email" class="font-label-sm text-label-sm text-on-surface-variant">Email</label>
                             <input type="email" id="login-email" required
                                 class="w-full bg-surface-container-lowest border border-outline-variant rounded-xl px-4 py-2 font-body-md text-body-md text-on-surface focus:ring-1 focus:ring-primary focus:border-primary outline-none transition-colors"
-                                placeholder="you@example.com" />
+                                placeholder="you@example.com" autocomplete="email" />
                         </div>
                         <div class="flex flex-col gap-2">
-                            <label class="font-label-sm text-label-sm text-on-surface-variant">Password</label>
+                            <label for="login-password" class="font-label-sm text-label-sm text-on-surface-variant">Password</label>
                             <input type="password" id="login-password" required
                                 class="w-full bg-surface-container-lowest border border-outline-variant rounded-xl px-4 py-2 font-body-md text-body-md text-on-surface focus:ring-1 focus:ring-primary focus:border-primary outline-none transition-colors"
-                                placeholder="••••••••" />
+                                placeholder="••••••••" autocomplete="current-password" />
                         </div>
                         <button type="submit" id="btn-login"
                             class="w-full bg-primary text-on-primary py-3 rounded-full font-label-md text-label-md hover:bg-primary/90 transition-all active:scale-95 shadow-md mt-2 flex justify-center items-center gap-2">Log
@@ -432,695 +406,47 @@
                         journey.</p>
                     <button
                         class="nav-link w-full bg-primary text-on-primary py-3 rounded-full font-label-md text-label-md hover:bg-primary/90 transition-all active:scale-95 shadow-md flex justify-center items-center gap-2"
-                        data-screen="onboarding">Continue</button>
+                        data-screen="guide">Continue</button>
                 </div>
             </div>
         </div>
-        <!-- SCREEN 2: DIRECTION OPTIONS -->
-        <div class="screen" id="screen-direction">
-            <div
-                class="max-w-container-max mx-auto w-full px-margin-mobile md:px-margin-desktop pt-10 pb-12 flex flex-col gap-stack-lg">
-                <section class="text-center max-w-2xl mx-auto flex flex-col gap-stack-sm">
-                    <h1 class="font-display text-headline-lg md:text-display text-on-surface">Direction Options</h1>
-                    <p class="font-body-lg text-body-lg text-on-surface-variant">Review these potential paths based on
-                        your recent reflections. Choose the one that resonates most.</p>
-                </section>
-                <section id="direction-options-view" class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
-                    <!-- Card 1: Creative Strategist -->
-                    <article
-                        class="bg-surface-container-lowest rounded-2xl p-stack-md flex flex-col gap-stack-sm soft-elevation-1 border border-primary/10 hover:soft-elevation-2 transition-shadow duration-300 relative overflow-hidden group">
-                        <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
-                            <span class="material-symbols-outlined filled-icon text-primary"
-                                style="font-size:48px;">psychology</span>
-                        </div>
-                        <header class="flex flex-col gap-base relative z-10">
-                            <span
-                                class="bg-secondary-container text-on-secondary-container px-2 py-1 rounded-full font-label-sm text-label-sm inline-flex items-center gap-1 w-fit"><span
-                                    class="material-symbols-outlined text-[14px]">psychology</span>Inference</span>
-                            <h2 class="font-headline-md text-headline-md text-on-surface">Creative Strategist</h2>
-                            <p class="font-body-md text-body-md text-on-surface-variant">Blends your analytical
-                                background with your emerging interest in design systems.</p>
-                        </header>
-                        <div class="expand-wrapper mt-4">
-                            <button
-                                class="expand-btn w-full flex items-center justify-between py-2 text-on-surface-variant hover:text-on-surface font-label-md text-label-md bg-surface-variant/50 hover:bg-surface-variant rounded-lg px-4 transition-colors">
-                                <span>View Details</span><span
-                                    class="material-symbols-outlined transition-transform duration-300">expand_more</span>
-                            </button>
-                            <div class="expand-content mt-2">
-                                <div class="flex flex-col gap-stack-sm px-2 pb-4">
-                                    <div>
-                                        <h4
-                                            class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-2">
-                                            Advantages</h4>
-                                        <ul class="flex flex-col gap-2 font-body-md text-body-md text-on-surface">
-                                            <li class="flex items-start gap-2"><span
-                                                    class="material-symbols-outlined text-primary text-[20px] mt-0.5">check_circle</span>High
-                                                market demand</li>
-                                            <li class="flex items-start gap-2"><span
-                                                    class="material-symbols-outlined text-primary text-[20px] mt-0.5">check_circle</span>Leverages
-                                                existing skills</li>
-                                        </ul>
-                                    </div>
-                                    <div>
-                                        <h4
-                                            class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-2">
-                                            Considerations</h4>
-                                        <ul class="flex flex-col gap-2 font-body-md text-body-md text-on-surface">
-                                            <li class="flex items-start gap-2"><span
-                                                    class="material-symbols-outlined text-outline text-[20px] mt-0.5">info</span>Requires
-                                                portfolio building</li>
-                                        </ul>
-                                    </div>
-                                    <div>
-                                        <h4
-                                            class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-2">
-                                            Core Skills Needed</h4>
-                                        <div class="flex flex-wrap gap-2">
-                                            <span
-                                                class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full font-label-sm text-label-sm">Systems
-                                                Thinking</span>
-                                            <span
-                                                class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full font-label-sm text-label-sm">Communication</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="mt-auto pt-stack-sm relative z-10">
-                            <button
-                                class="nav-link w-full bg-primary text-white py-3 rounded-full font-label-md text-label-md hover:bg-primary/90 hover:text-white transition-all active:scale-95 shadow-md"
-                                data-screen="plan">Choose this path</button>
-                        </div>
-                    </article>
-                    <!-- Card 2: Technical Architect -->
-                    <article
-                        class="bg-surface-container-lowest rounded-2xl p-stack-md flex flex-col gap-stack-sm soft-elevation-1 border border-primary/10 hover:soft-elevation-2 transition-shadow duration-300 relative overflow-hidden group">
-                        <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
-                            <span class="material-symbols-outlined filled-icon text-primary"
-                                style="font-size:48px;">architecture</span>
-                        </div>
-                        <header class="flex flex-col gap-base relative z-10">
-                            <span
-                                class="bg-primary-container text-on-primary-container px-2 py-1 rounded-full font-label-sm text-label-sm inline-flex items-center gap-1 w-fit"><span
-                                    class="material-symbols-outlined text-[14px]">fact_check</span>Fact</span>
-                            <h2 class="font-headline-md text-headline-md text-on-surface">Technical Architect</h2>
-                            <p class="font-body-md text-body-md text-on-surface-variant">A direct progression based on
-                                your last three roles and documented successes.</p>
-                        </header>
-                        <div class="expand-wrapper mt-4">
-                            <button
-                                class="expand-btn w-full flex items-center justify-between py-2 text-on-surface-variant hover:text-on-surface font-label-md text-label-md bg-surface-variant/50 hover:bg-surface-variant rounded-lg px-4 transition-colors">
-                                <span>View Details</span><span
-                                    class="material-symbols-outlined transition-transform duration-300">expand_more</span>
-                            </button>
-                            <div class="expand-content mt-2">
-                                <div class="flex flex-col gap-stack-sm px-2 pb-4">
-                                    <div>
-                                        <h4
-                                            class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-2">
-                                            Advantages</h4>
-                                        <ul class="flex flex-col gap-2 font-body-md text-body-md text-on-surface">
-                                            <li class="flex items-start gap-2"><span
-                                                    class="material-symbols-outlined text-primary text-[20px] mt-0.5">check_circle</span>High
-                                                confidence level</li>
-                                            <li class="flex items-start gap-2"><span
-                                                    class="material-symbols-outlined text-primary text-[20px] mt-0.5">check_circle</span>Clear
-                                                career progression</li>
-                                        </ul>
-                                    </div>
-                                    <div>
-                                        <h4
-                                            class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-2">
-                                            Considerations</h4>
-                                        <ul class="flex flex-col gap-2 font-body-md text-body-md text-on-surface">
-                                            <li class="flex items-start gap-2"><span
-                                                    class="material-symbols-outlined text-outline text-[20px] mt-0.5">info</span>Risk
-                                                of burnout reported previously</li>
-                                        </ul>
-                                    </div>
-                                    <div>
-                                        <h4
-                                            class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-2">
-                                            Core Skills Needed</h4>
-                                        <div class="flex flex-wrap gap-2">
-                                            <span
-                                                class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full font-label-sm text-label-sm">Architecture
-                                                Design</span>
-                                            <span
-                                                class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full font-label-sm text-label-sm">Mentorship</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="mt-auto pt-stack-sm relative z-10">
-                            <button
-                                class="nav-link w-full bg-primary text-white py-3 rounded-full font-label-md text-label-md hover:bg-primary/90 hover:text-white transition-all active:scale-95 shadow-md"
-                                data-screen="plan">Choose this path</button>
-                        </div>
-                    </article>
-                    <!-- Card 3: Product Innovator -->
-                    <article
-                        class="bg-surface-container-lowest rounded-2xl p-stack-md flex flex-col gap-stack-sm soft-elevation-1 border border-primary/10 hover:soft-elevation-2 transition-shadow duration-300 relative overflow-hidden group">
-                        <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
-                            <span class="material-symbols-outlined filled-icon text-primary"
-                                style="font-size:48px;">auto_awesome</span>
-                        </div>
-                        <header class="flex flex-col gap-base relative z-10">
-                            <span
-                                class="bg-secondary-container text-on-secondary-container px-2 py-1 rounded-full font-label-sm text-label-sm inline-flex items-center gap-1 w-fit"><span
-                                    class="material-symbols-outlined text-[14px]">psychology</span>Inference</span>
-                            <h2 class="font-headline-md text-headline-md text-on-surface">Product Innovator</h2>
-                            <p class="font-body-md text-body-md text-on-surface-variant">Focuses on finding new
-                                solutions and exploring uncharted territories in your field.</p>
-                        </header>
-                        <div class="expand-wrapper mt-4">
-                            <button
-                                class="expand-btn w-full flex items-center justify-between py-2 text-on-surface-variant hover:text-on-surface font-label-md text-label-md bg-surface-variant/50 hover:bg-surface-variant rounded-lg px-4 transition-colors">
-                                <span>View Details</span><span
-                                    class="material-symbols-outlined transition-transform duration-300">expand_more</span>
-                            </button>
-                            <div class="expand-content mt-2">
-                                <div class="flex flex-col gap-stack-sm px-2 pb-4">
-                                    <div>
-                                        <h4
-                                            class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-2">
-                                            Advantages</h4>
-                                        <ul class="flex flex-col gap-2 font-body-md text-body-md text-on-surface">
-                                            <li class="flex items-start gap-2"><span
-                                                    class="material-symbols-outlined text-primary text-[20px] mt-0.5">check_circle</span>High
-                                                creative fulfillment</li>
-                                            <li class="flex items-start gap-2"><span
-                                                    class="material-symbols-outlined text-primary text-[20px] mt-0.5">check_circle</span>Flexible
-                                                environment</li>
-                                        </ul>
-                                    </div>
-                                    <div>
-                                        <h4
-                                            class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-2">
-                                            Considerations</h4>
-                                        <ul class="flex flex-col gap-2 font-body-md text-body-md text-on-surface">
-                                            <li class="flex items-start gap-2"><span
-                                                    class="material-symbols-outlined text-outline text-[20px] mt-0.5">info</span>Higher
-                                                ambiguity</li>
-                                        </ul>
-                                    </div>
-                                    <div>
-                                        <h4
-                                            class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-2">
-                                            Core Skills Needed</h4>
-                                        <div class="flex flex-wrap gap-2">
-                                            <span
-                                                class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full font-label-sm text-label-sm">Prototyping</span>
-                                            <span
-                                                class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full font-label-sm text-label-sm">User
-                                                Research</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="mt-auto pt-stack-sm relative z-10">
-                            <button
-                                class="nav-link w-full bg-primary text-white py-3 rounded-full font-label-md text-label-md hover:bg-primary/90 hover:text-white transition-all active:scale-95 shadow-md"
-                                data-screen="plan">Choose this path</button>
-                        </div>
-                    </article>
-
-                    <!-- Card 6: UX Engineer -->
-                    <article
-                        class="bg-surface-container-lowest rounded-2xl p-stack-md flex flex-col gap-stack-sm soft-elevation-1 border border-primary/10 hover:soft-elevation-2 transition-shadow duration-300 relative overflow-hidden group">
-                        <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
-                            <span class="material-symbols-outlined filled-icon text-primary"
-                                style="font-size:48px;">design_services</span>
-                        </div>
-                        <header class="flex flex-col gap-base relative z-10">
-                            <span
-                                class="bg-secondary-container text-on-secondary-container px-2 py-1 rounded-full font-label-sm text-label-sm inline-flex items-center gap-1 w-fit"><span
-                                    class="material-symbols-outlined text-[14px]">psychology</span>Inference</span>
-                            <h2 class="font-headline-md text-headline-md text-on-surface">UX Engineer</h2>
-                            <p class="font-body-md text-body-md text-on-surface-variant">Focuses on bridging design and
-                                development to create seamless user experiences.</p>
-                        </header>
-                        <div class="expand-wrapper mt-4">
-                            <button
-                                class="expand-btn w-full flex items-center justify-between py-2 text-on-surface-variant hover:text-on-surface font-label-md text-label-md bg-surface-variant/50 hover:bg-surface-variant rounded-lg px-4 transition-colors">
-                                <span>View Details</span><span
-                                    class="material-symbols-outlined transition-transform duration-300">expand_more</span>
-                            </button>
-                            <div class="expand-content mt-2">
-                                <div class="flex flex-col gap-stack-sm px-2 pb-4">
-                                    <div>
-                                        <h4
-                                            class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-2">
-                                            Advantages</h4>
-                                        <ul class="flex flex-col gap-2 font-body-md text-body-md text-on-surface">
-                                            <li class="flex items-start gap-2"><span
-                                                    class="material-symbols-outlined text-primary text-[20px] mt-0.5">check_circle</span>High
-                                                creative fulfillment</li>
-                                            <li class="flex items-start gap-2"><span
-                                                    class="material-symbols-outlined text-primary text-[20px] mt-0.5">check_circle</span>Cross-functional
-                                            </li>
-                                        </ul>
-                                    </div>
-                                    <div>
-                                        <h4
-                                            class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-2">
-                                            Considerations</h4>
-                                        <ul class="flex flex-col gap-2 font-body-md text-body-md text-on-surface">
-                                            <li class="flex items-start gap-2"><span
-                                                    class="material-symbols-outlined text-outline text-[20px] mt-0.5">info</span>Constantly
-                                                shifting tooling</li>
-                                        </ul>
-                                    </div>
-                                    <div>
-                                        <h4
-                                            class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-2">
-                                            Core Skills Needed</h4>
-                                        <div class="flex flex-wrap gap-2">
-                                            <span
-                                                class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full font-label-sm text-label-sm">CSS
-                                                & Prototyping</span>
-                                            <span
-                                                class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full font-label-sm text-label-sm">User
-                                                Research</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="mt-auto pt-stack-sm relative z-10">
-                            <button
-                                class="nav-link w-full bg-primary text-white py-3 rounded-full font-label-md text-label-md hover:bg-primary/90 hover:text-white transition-all active:scale-95 shadow-md"
-                                data-screen="plan">Choose this path</button>
-                        </div>
-                    </article>
-                </section>
-                <section id="direction-locked-view" class="hidden flex-col items-center justify-center text-center max-w-2xl mx-auto py-12 px-6 gap-6 bg-surface-container-lowest rounded-2xl border border-primary/10 soft-elevation-1">
-                    <span class="material-symbols-outlined text-primary text-6xl">check_circle</span>
-                    <div class="flex flex-col gap-2 mt-4">
-                        <h2 class="font-headline-md text-headline-md text-on-surface">You chose <span id="locked-direction-name" class="text-primary font-bold"></span></h2>
-                        <p class="font-body-md text-body-md text-on-surface-variant mt-2">You are currently focusing on this path. Head over to the Plan page to update your tasks, or continue your journey.</p>
-                    </div>
-                    <button class="nav-link w-full max-w-[240px] bg-primary text-white py-3 rounded-full font-label-md text-label-md hover:bg-primary/90 transition-all shadow-md mt-6" data-screen="plan">Continue to Plan</button>
-                </section>
-            </div>
+        <section class="screen" id="screen-chat">
+      <div class="wrap chat-wrap">
+        <div class="page-heading"><span class="eyebrow">Your reflection space</span><h1>What’s on your mind?</h1><p>Start wherever you are. We can sort through it together, one question at a time.</p></div>
+        <div class="chat-card">
+          <div class="chat-head"><div class="guide-avatar"><span class="material-symbols-outlined">trip_origin</span></div><div><strong>Slime AI guide</strong><small><span class="online"></span>Here to help you explore</small></div></div>
+          <div id="chat-history" class="chat-history" aria-live="polite"></div>
+          <form id="chat-form" class="chat-composer"><div class="composer-row"><textarea id="chat-input" rows="1" maxlength="1600" placeholder="Tell me what you’re thinking about…" aria-label="Your message"></textarea><button class="send-btn" id="chat-send" type="submit" aria-label="Send message"><span class="material-symbols-outlined">arrow_upward</span></button></div><div class="chat-hint">Slime AI will reply to your message. Leave out names, contact details, and private information.</div></form>
         </div>
-        <!-- SCREEN 3: WEEKLY PLAN -->
-        <div class="screen" id="screen-plan">
-            <div class="flex flex-col items-center justify-start px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto pt-8 pb-12 min-h-[75vh]">
-                <div class="text-center mb-stack-lg w-full max-w-2xl">
-                    <h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-stack-sm">
-                        Your Plan
-                    </h1>
-                    <p class="font-body-lg text-body-lg text-on-surface-variant">Step-by-step guidance based on your chosen direction.</p>
-                </div>
+        <div class="prompt-row"><button class="chip" data-prompt="I’m not sure what I want to do yet.">I’m not sure yet</button><button class="chip" data-prompt="Help me figure out what I enjoy learning about.">What do I enjoy?</button><button class="chip" data-prompt="How can I explore a career idea without committing to it?">How do I explore?</button></div>
+        <div id="chat-explore-cta" class="chat-explore-cta hidden"><div><strong>Your next step is ready when you are</strong><span>Turn what you shared into a few career ideas to explore.</span></div><button class="btn" type="button" data-screen="explore">Explore career ideas <span class="material-symbols-outlined">arrow_forward</span></button></div>
+      </div>
+    </section>
 
-                <div class="w-full max-w-3xl space-y-stack-lg">
-                    <!-- DAY 1 -->
-                    <article class="glass-card rounded-[32px] p-stack-lg w-full relative overflow-hidden">
-                        <div class="absolute inset-0 bg-gradient-to-br from-primary-fixed/10 to-transparent opacity-50 pointer-events-none rounded-[32px]"></div>
-                        <div class="relative z-10 w-full flex flex-col">
-                            <h2 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Day 1: Quick Start</h2>
-                            <div class="space-y-4 mb-stack-md">
-                                <p class="font-body-md text-body-md text-on-surface-variant">Answer a couple of short questions to unlock your first resource.</p>
-                                
-                                <div class="bg-surface-container-lowest border border-outline-variant rounded-2xl p-4 shadow-sm">
-                                    <label class="block font-label-md text-label-md text-on-surface mb-2">1. What is your primary goal right now?</label>
-                                    <input type="text" placeholder="Type here..." class="bg-transparent border-b border-outline-variant outline-none text-on-surface font-body-md w-full pb-1 focus:border-primary transition-colors" />
-                                </div>
-                                <div class="bg-surface-container-lowest border border-outline-variant rounded-2xl p-4 shadow-sm">
-                                    <label class="block font-label-md text-label-md text-on-surface mb-2">2. What feels like the biggest obstacle?</label>
-                                    <input type="text" placeholder="Type here..." class="bg-transparent border-b border-outline-variant outline-none text-on-surface font-body-md w-full pb-1 focus:border-primary transition-colors" />
-                                </div>
-                                
-                                <button class="bg-primary text-on-primary hover:bg-primary/90 rounded-full px-6 py-3 font-label-md text-label-md transition-all shadow-md mt-2 w-fit">Submit Answers</button>
-                            </div>
-                            
-                            <!-- Value Delivery -->
-                            <div class="mt-4 p-4 bg-secondary-container rounded-2xl border border-secondary/20">
-                                <h3 class="font-label-lg text-label-lg text-on-secondary-container mb-2 flex items-center gap-2"><span class="material-symbols-outlined">play_circle</span> Curated Resource Unlocked</h3>
-                                <p class="font-body-sm text-body-sm text-on-secondary-container mb-3">Here is a quick video on breaking down your goals based on your direction.</p>
-                                <a href="#" class="inline-flex items-center gap-2 text-primary font-label-md hover:underline"><span class="material-symbols-outlined text-[18px]">link</span> Watch on YouTube</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- DAY 2 -->
-                    <article class="glass-card rounded-[32px] p-stack-lg w-full relative overflow-hidden opacity-90">
-                        <div class="relative z-10 w-full flex flex-col">
-                            <div class="flex justify-between items-start mb-stack-sm">
-                                <h2 class="font-headline-md text-headline-md text-on-surface">Day 2: Deep Dive</h2>
-                                <span class="px-3 py-1 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-[10px] uppercase tracking-wider">Locked</span>
-                            </div>
-                            <div class="space-y-4 mb-stack-md">
-                                <p class="font-body-md text-body-md text-on-surface-variant">Let's go deeper. (Placeholder for 5-8 questions)</p>
-                                
-                                <div class="bg-surface-container-lowest border border-outline-variant rounded-2xl p-4 shadow-sm opacity-60">
-                                    <label class="block font-label-md text-label-md text-on-surface mb-2">Did yesterday's video resonate?</label>
-                                    <input type="text" disabled placeholder="Locked..." class="bg-transparent border-b border-outline-variant outline-none text-on-surface font-body-md w-full pb-1" />
-                                </div>
-                                <div class="bg-surface-container-lowest border border-outline-variant rounded-2xl p-4 shadow-sm opacity-60">
-                                    <label class="block font-label-md text-label-md text-on-surface mb-2">Question 2...</label>
-                                    <input type="text" disabled placeholder="Locked..." class="bg-transparent border-b border-outline-variant outline-none text-on-surface font-body-md w-full pb-1" />
-                                </div>
-                                <div class="bg-surface-container-lowest border border-outline-variant rounded-2xl p-4 shadow-sm opacity-60">
-                                    <label class="block font-label-md text-label-md text-on-surface mb-2">Question 3...</label>
-                                    <input type="text" disabled placeholder="Locked..." class="bg-transparent border-b border-outline-variant outline-none text-on-surface font-body-md w-full pb-1" />
-                                </div>
-                                <div class="bg-surface-container-lowest border border-outline-variant rounded-2xl p-4 shadow-sm opacity-60">
-                                    <label class="block font-label-md text-label-md text-on-surface mb-2">Question 4...</label>
-                                    <input type="text" disabled placeholder="Locked..." class="bg-transparent border-b border-outline-variant outline-none text-on-surface font-body-md w-full pb-1" />
-                                </div>
-                                <div class="bg-surface-container-lowest border border-outline-variant rounded-2xl p-4 shadow-sm opacity-60">
-                                    <label class="block font-label-md text-label-md text-on-surface mb-2">Question 5...</label>
-                                    <input type="text" disabled placeholder="Locked..." class="bg-transparent border-b border-outline-variant outline-none text-on-surface font-body-md w-full pb-1" />
-                                </div>
-                            </div>
-
-                            <!-- Value Delivery 2 -->
-                            <div class="mt-4 p-4 bg-tertiary-container rounded-2xl border border-tertiary/20 opacity-60">
-                                <h3 class="font-label-lg text-label-lg text-on-tertiary-container mb-2 flex items-center gap-2"><span class="material-symbols-outlined">picture_as_pdf</span> Your Personal Roadmap</h3>
-                                <p class="font-body-sm text-body-sm text-on-tertiary-container">Unlocks after Day 2 questions.</p>
-                            </div>
-
-                            <div class="mt-6 pt-4 border-t border-outline-variant/30 flex flex-col sm:flex-row items-center justify-between gap-4">
-                                <p class="font-body-sm text-body-sm text-on-surface-variant text-center sm:text-left">Not feeling this direction? Today is the last day you can switch before the week locks.</p>
-                                <button class="nav-link shrink-0 px-4 py-2 rounded-full border border-error text-error hover:bg-error-container hover:text-on-error-container transition-colors font-label-md text-label-md" data-screen="direction">
-                                    Switch Direction Path
-                                </button>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- DAY 3 -->
-                    <article class="glass-card rounded-[32px] p-stack-lg w-full relative overflow-hidden opacity-70">
-                        <div class="relative z-10 w-full flex flex-col">
-                            <div class="flex justify-between items-start mb-stack-sm">
-                                <h2 class="font-headline-md text-headline-md text-on-surface">Day 3: Market Analysis</h2>
-                                <span class="px-3 py-1 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-[10px] uppercase tracking-wider">Locked</span>
-                            </div>
-                            <div class="p-4 bg-surface-container-low rounded-2xl border border-outline-variant/30 mb-4">
-                                <p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">insights</span> Market analysis will appear here.</p>
-                            </div>
-                            <div class="flex items-center gap-3">
-                                <input type="text" disabled placeholder="Quick check-in: How are you feeling today?" class="bg-surface-container-lowest border border-outline-variant rounded-full px-4 py-2 outline-none text-on-surface font-body-md w-full opacity-60" />
-                                <button disabled class="shrink-0 w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant opacity-60"><span class="material-symbols-outlined text-[20px]">send</span></button>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- DAY 4 -->
-                    <article class="glass-card rounded-[32px] p-stack-lg w-full relative overflow-hidden opacity-70">
-                        <div class="relative z-10 w-full flex flex-col">
-                            <div class="flex justify-between items-start mb-stack-sm">
-                                <h2 class="font-headline-md text-headline-md text-on-surface">Day 4: Job Opportunities</h2>
-                                <span class="px-3 py-1 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-[10px] uppercase tracking-wider">Locked</span>
-                            </div>
-                            <div class="p-4 bg-surface-container-low rounded-2xl border border-outline-variant/30 mb-4">
-                                <p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">work</span> Job opportunities and applications will appear here.</p>
-                            </div>
-                            <div class="flex items-center gap-3">
-                                <input type="text" disabled placeholder="Quick check-in: Any thoughts on these roles?" class="bg-surface-container-lowest border border-outline-variant rounded-full px-4 py-2 outline-none text-on-surface font-body-md w-full opacity-60" />
-                                <button disabled class="shrink-0 w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant opacity-60"><span class="material-symbols-outlined text-[20px]">send</span></button>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- DAY 5 -->
-                    <article class="glass-card rounded-[32px] p-stack-lg w-full relative overflow-hidden opacity-70">
-                        <div class="relative z-10 w-full flex flex-col">
-                            <div class="flex justify-between items-start mb-stack-sm">
-                                <h2 class="font-headline-md text-headline-md text-on-surface">Day 5: Industry Trends</h2>
-                                <span class="px-3 py-1 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-[10px] uppercase tracking-wider">Locked</span>
-                            </div>
-                            <div class="p-4 bg-surface-container-low rounded-2xl border border-outline-variant/30 mb-4">
-                                <p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">trending_up</span> Continuing resource drip will appear here.</p>
-                            </div>
-                            <div class="flex items-center gap-3">
-                                <input type="text" disabled placeholder="Quick check-in: Ready for the weekend?" class="bg-surface-container-lowest border border-outline-variant rounded-full px-4 py-2 outline-none text-on-surface font-body-md w-full opacity-60" />
-                                <button disabled class="shrink-0 w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant opacity-60"><span class="material-symbols-outlined text-[20px]">send</span></button>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-            </div>
+<section class="screen" id="screen-explore">
+      <div class="wrap">
+        <div class="page-heading"><span class="eyebrow">Explore at your pace</span><h1>Which ideas feel interesting?</h1><p>Ask a question or use your voice. Slime AI will turn it into three career idea cards you can compare and save.</p></div>
+        <form id="explore-form" class="section-card explore-composer">
+          <div class="explore-prompt-head"><label for="explore-input" class="explore-label">Ask Slime AI a question</label><button id="explore-choice-helper" class="chip" type="button">Help me choose</button></div>
+          <div class="explore-input-row"><textarea id="explore-input" rows="2" maxlength="1600" placeholder="For example: I like art and solving puzzles. Help me compare a few paths." aria-label="Ask Slime AI from Explore"></textarea><button id="explore-mic" class="mic-btn" type="button" aria-label="Use voice input" title="Use voice input"><span class="material-symbols-outlined">mic</span></button><button id="explore-send" class="send-btn" type="submit" aria-label="Send question"><span class="material-symbols-outlined">arrow_upward</span></button></div>
+          <p id="explore-voice-status" class="muted" role="status" aria-live="polite"></p><p id="explore-reply" class="explore-reply hidden" role="status" aria-live="polite"></p>
+          <p class="privacy-note">Your question updates the career idea cards below. Leave out names and contact details.</p>
+        </form>
+        <div class="examples-heading"><div><span class="eyebrow">Example directions</span><h2>Some paths to get you thinking</h2></div><button id="generate-directions-btn" class="btn"><span class="material-symbols-outlined">auto_awesome</span> Make mine personal</button></div>
+        <p id="directions-ai-status" class="status-line" role="status" aria-live="polite">Ask a question above or choose “Make mine personal” to create three ideas from what you share.</p>
+        <div id="direction-options-view" class="idea-grid">
+          <article class="idea-card section-card"><span class="idea-icon"><span class="material-symbols-outlined">psychology</span></span><span class="idea-tag">Example path</span><h2>Creative Strategist</h2><p>Connects research, communication, and creative problem-solving to help shape a product or campaign.</p><div class="idea-details"><strong>Try exploring</strong><span>Choose a product you like and write down why it works for its users.</span></div><button class="idea-save-btn" data-save-direction="true" data-title="Creative Strategist" data-step="Choose a product you like and write down why it works for its users.">Save as a path to explore</button></article>
+          <article class="idea-card section-card"><span class="idea-icon"><span class="material-symbols-outlined">architecture</span></span><span class="idea-tag">Example path</span><h2>Technical Architect</h2><p>Plans how software systems fit together, balancing reliability, clear structure, and user needs.</p><div class="idea-details"><strong>Try exploring</strong><span>Sketch how a simple app feature might work from start to finish.</span></div><button class="idea-save-btn" data-save-direction="true" data-title="Technical Architect" data-step="Sketch how a simple app feature might work from start to finish.">Save as a path to explore</button></article>
+          <article class="idea-card section-card"><span class="idea-icon"><span class="material-symbols-outlined">auto_awesome</span></span><span class="idea-tag">Example path</span><h2>Product Innovator</h2><p>Looks for everyday problems and tests practical new ways to solve them.</p><div class="idea-details"><strong>Try exploring</strong><span>Notice a small frustration this week and brainstorm three possible fixes.</span></div><button class="idea-save-btn" data-save-direction="true" data-title="Product Innovator" data-step="Notice a small frustration this week and brainstorm three possible fixes.">Save as a path to explore</button></article>
+          <article class="idea-card section-card"><span class="idea-icon"><span class="material-symbols-outlined">design_services</span></span><span class="idea-tag">Example path</span><h2>UX Engineer</h2><p>Brings design and development together to make digital tools easier to use.</p><div class="idea-details"><strong>Try exploring</strong><span>Redesign one confusing screen from an app you already use.</span></div><button class="idea-save-btn" data-save-direction="true" data-title="UX Engineer" data-step="Redesign one confusing screen from an app you already use.">Save as a path to explore</button></article>
         </div>
-        <!-- SCREEN 4: DAILY LOG -->
-        <div class="screen" id="screen-log">
-            <main class="w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-8 pb-20 relative">
-                <form id="log-form" class="space-y-stack-md max-w-3xl mx-auto relative z-10">
-                    <div class="absolute top-4 right-4 md:right-8 w-20 h-20 opacity-30 pointer-events-none z-0">
-                        <div class="w-full h-full rounded-full bg-primary-fixed flex items-center justify-center">
-                            <span class="material-symbols-outlined filled-icon text-primary"
-                                style="font-size:32px;">trip_origin</span>
-                        </div>
-                    </div>
-                    <section class="mb-stack-lg text-center mt-stack-md relative z-10">
-                        <h1
-                            class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-stack-sm">
-                            Your Daily Rhythm</h1>
-                        <p class="font-body-lg text-body-lg text-on-surface-variant">A gentle record of time.</p>
-                    </section>
-                    <section class="mb-stack-lg overflow-x-auto pb-4 hide-scrollbar relative z-10">
-                        <div id="daily-rhythm-calendar"
-                            class="flex gap-gutter justify-start md:justify-center min-w-max px-2">
-                            <!-- Rendered by JS -->
-                        </div>
-                    </section>
-                    <section class="max-w-2xl mx-auto space-y-stack-md relative z-10">
-                        <div class="space-y-4" id="log-days-container">
-                            <!-- Monday -->
-                            <div class="day-compartment glass-card rounded-2xl p-4 flex flex-col items-start gap-4 transition-all duration-300"
-                                data-day="1">
-                                <h3
-                                    class="day-title font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant w-full border-b border-outline-variant/30 pb-2 flex items-center justify-between relative z-10">
-                                    <span>Monday</span>
-                                    <span
-                                        class="today-badge hidden bg-primary text-on-primary px-2 py-0.5 rounded-full text-[10px]">TODAY</span>
-                                </h3>
-                                <div
-                                    class="flex flex-col sm:flex-row items-center justify-between gap-4 w-full relative z-10">
-                                    <span class="font-body-lg text-on-surface font-medium">Review portfolio</span>
-                                    <div
-                                        class="task-buttons-container flex flex-wrap gap-2 justify-center sm:justify-end w-full sm:w-auto">
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-primary-container hover:text-on-primary-container transition-colors"
-                                            data-val="done">Done</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-secondary-container hover:text-on-secondary-container transition-colors"
-                                            data-val="partly">Partly</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-surface-container-highest transition-colors"
-                                            data-val="skip">Skipped</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-surface-container-highest transition-colors"
-                                            data-val="gently">Gently</button>
-                                    </div>
-                                </div>
-                            </div>
+      </div>
+    </section>
 
-                            <!-- Tuesday -->
-                            <div class="day-compartment glass-card rounded-2xl p-4 flex flex-col items-start gap-4 transition-all duration-300"
-                                data-day="2">
-                                <h3
-                                    class="day-title font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant w-full border-b border-outline-variant/30 pb-2 flex items-center justify-between relative z-10">
-                                    <span>Tuesday</span>
-                                    <span
-                                        class="today-badge hidden bg-primary text-on-primary px-2 py-0.5 rounded-full text-[10px]">TODAY</span>
-                                </h3>
-                                <div
-                                    class="flex flex-col sm:flex-row items-center justify-between gap-4 w-full relative z-10">
-                                    <span class="font-body-lg text-on-surface font-medium">Update resume</span>
-                                    <div
-                                        class="task-buttons-container flex flex-wrap gap-2 justify-center sm:justify-end w-full sm:w-auto">
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-primary-container hover:text-on-primary-container transition-colors"
-                                            data-val="done">Done</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-secondary-container hover:text-on-secondary-container transition-colors"
-                                            data-val="partly">Partly</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-surface-container-highest transition-colors"
-                                            data-val="skip">Skipped</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-surface-container-highest transition-colors"
-                                            data-val="gently">Gently</button>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Wednesday -->
-                            <div class="day-compartment glass-card rounded-2xl p-4 flex flex-col items-start gap-4 transition-all duration-300"
-                                data-day="3">
-                                <h3
-                                    class="day-title font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant w-full border-b border-outline-variant/30 pb-2 flex items-center justify-between relative z-10">
-                                    <span>Wednesday</span>
-                                    <span
-                                        class="today-badge hidden bg-primary text-on-primary px-2 py-0.5 rounded-full text-[10px]">TODAY</span>
-                                </h3>
-                                <div
-                                    class="flex flex-col sm:flex-row items-center justify-between gap-4 w-full relative z-10">
-                                    <span class="font-body-lg text-on-surface font-medium">Read industry article</span>
-                                    <div
-                                        class="task-buttons-container flex flex-wrap gap-2 justify-center sm:justify-end w-full sm:w-auto">
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-primary-container hover:text-on-primary-container transition-colors"
-                                            data-val="done">Done</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-secondary-container hover:text-on-secondary-container transition-colors"
-                                            data-val="partly">Partly</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-surface-container-highest transition-colors"
-                                            data-val="skip">Skipped</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-surface-container-highest transition-colors"
-                                            data-val="gently">Gently</button>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Thursday -->
-                            <div class="day-compartment glass-card rounded-2xl p-4 flex flex-col items-start gap-4 transition-all duration-300"
-                                data-day="4">
-                                <h3
-                                    class="day-title font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant w-full border-b border-outline-variant/30 pb-2 flex items-center justify-between relative z-10">
-                                    <span>Thursday</span>
-                                    <span
-                                        class="today-badge hidden bg-primary text-on-primary px-2 py-0.5 rounded-full text-[10px]">TODAY</span>
-                                </h3>
-                                <div
-                                    class="flex flex-col sm:flex-row items-center justify-between gap-4 w-full relative z-10">
-                                    <span class="font-body-lg text-on-surface font-medium">Reach out to a
-                                        connection</span>
-                                    <div
-                                        class="task-buttons-container flex flex-wrap gap-2 justify-center sm:justify-end w-full sm:w-auto">
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-primary-container hover:text-on-primary-container transition-colors"
-                                            data-val="done">Done</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-secondary-container hover:text-on-secondary-container transition-colors"
-                                            data-val="partly">Partly</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-surface-container-highest transition-colors"
-                                            data-val="skip">Skipped</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-surface-container-highest transition-colors"
-                                            data-val="gently">Gently</button>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Friday -->
-                            <div class="day-compartment glass-card rounded-2xl p-4 flex flex-col items-start gap-4 transition-all duration-300"
-                                data-day="5">
-                                <h3
-                                    class="day-title font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant w-full border-b border-outline-variant/30 pb-2 flex items-center justify-between relative z-10">
-                                    <span>Friday</span>
-                                    <span
-                                        class="today-badge hidden bg-primary text-on-primary px-2 py-0.5 rounded-full text-[10px]">TODAY</span>
-                                </h3>
-                                <div
-                                    class="flex flex-col sm:flex-row items-center justify-between gap-4 w-full relative z-10">
-                                    <span class="font-body-lg text-on-surface font-medium">Organize notes</span>
-                                    <div
-                                        class="task-buttons-container flex flex-wrap gap-2 justify-center sm:justify-end w-full sm:w-auto">
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-primary-container hover:text-on-primary-container transition-colors"
-                                            data-val="done">Done</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-secondary-container hover:text-on-secondary-container transition-colors"
-                                            data-val="partly">Partly</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-surface-container-highest transition-colors"
-                                            data-val="skip">Skipped</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-surface-container-highest transition-colors"
-                                            data-val="gently">Gently</button>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Saturday -->
-                            <div class="day-compartment glass-card rounded-2xl p-4 flex flex-col items-start gap-4 transition-all duration-300"
-                                data-day="6">
-                                <h3
-                                    class="day-title font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant w-full border-b border-outline-variant/30 pb-2 flex items-center justify-between relative z-10">
-                                    <span>Saturday</span>
-                                    <span
-                                        class="today-badge hidden bg-primary text-on-primary px-2 py-0.5 rounded-full text-[10px]">TODAY</span>
-                                </h3>
-                                <div
-                                    class="flex flex-col sm:flex-row items-center justify-between gap-4 w-full relative z-10">
-                                    <span class="font-body-lg text-on-surface font-medium">Reflect on week</span>
-                                    <div
-                                        class="task-buttons-container flex flex-wrap gap-2 justify-center sm:justify-end w-full sm:w-auto">
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-primary-container hover:text-on-primary-container transition-colors"
-                                            data-val="done">Done</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-secondary-container hover:text-on-secondary-container transition-colors"
-                                            data-val="partly">Partly</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-surface-container-highest transition-colors"
-                                            data-val="skip">Skipped</button>
-                                        <button
-                                            class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-surface-container-highest transition-colors"
-                                            data-val="gently">Gently</button>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Sunday (Special AI Session) -->
-                            <div
-                                class="rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4 transition-all duration-300 bg-gradient-to-r from-primary-container to-secondary-container text-on-primary-container shadow-sm border border-primary/20">
-                                <div class="flex flex-col gap-1 w-full text-center sm:text-left">
-                                    <h3
-                                        class="font-label-sm text-label-sm uppercase tracking-wider opacity-80 flex items-center justify-center sm:justify-start gap-1">
-                                        <span class="material-symbols-outlined text-[16px]">auto_awesome</span> Sunday
-                                        Bonus
-                                    </h3>
-                                    <span class="font-headline-sm text-headline-sm font-medium">30-minute talk session
-                                        with AI agent</span>
-                                </div>
-                                <button
-                                    class="shrink-0 bg-primary text-on-primary px-6 py-3 rounded-full font-label-md hover:bg-primary/90 transition-colors shadow-md opacity-50 pointer-events-none"
-                                    title="Coming soon">
-                                    Join Session
-                                </button>
-                            </div>
-                        </div>
-                        <div class="flex flex-col gap-4 pt-4">
-                            <button id="add-intention-btn"
-                                class="w-full py-4 border-2 border-dashed border-outline-variant rounded-2xl text-on-surface-variant font-label-md hover:bg-surface-container-low transition-colors flex items-center justify-center gap-2">
-                                <span class="material-symbols-outlined">add</span>Add gentle intention
-                            </button>
-                            <div id="add-intention-form"
-                                class="hidden w-full p-4 border border-outline-variant rounded-2xl flex flex-col gap-3">
-                                <input type="text" id="intention-name" placeholder="Task name..."
-                                    class="bg-surface-container-low rounded-lg px-3 py-2 outline-none border border-transparent focus:border-primary text-on-surface w-full" />
-                                <textarea id="intention-desc" placeholder="Short description..."
-                                    class="bg-surface-container-low rounded-lg px-3 py-2 outline-none border border-transparent focus:border-primary text-on-surface resize-none w-full"></textarea>
-                                <div class="flex justify-end gap-2">
-                                    <button id="cancel-intention-btn"
-                                        class="px-4 py-2 text-on-surface-variant hover:bg-surface-container-low rounded-full transition-colors">Cancel</button>
-                                    <button id="save-intention-btn"
-                                        class="px-4 py-2 bg-primary text-on-primary rounded-full hover:bg-primary/90 transition-colors">Save</button>
-                                </div>
-                            </div>
-                            <div class="flex justify-end">
-                                <button id="daily-submit"
-                                    class="bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded-full hover:scale-95 transition-transform duration-200 shadow-sm flex items-center gap-2">
-                                    Gently Save <span
-                                        class="material-symbols-outlined filled-icon text-sm">favorite</span>
-                                </button>
-                            </div>
-                        </div>
-                    </section>
-        </div>
-        </div>
-        <!-- SCREEN 5: JOURNEY / EVOLVING PROFILE -->
+<!-- SCREEN 3: WEEKLY PLAN -->
+        <section class="screen" id="screen-log"><main class="w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-8 pb-20"><header class="max-w-3xl mx-auto text-center mb-stack-lg"><span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">A moment for today</span><h1 class="font-display text-headline-lg md:text-display text-on-surface mt-2">Daily log</h1><p class="font-body-lg text-body-lg text-on-surface-variant mt-3">Record what you tried, even if you only did a little. Every check-in counts.</p></header><div id="daily-log-content" class="max-w-3xl mx-auto">Loading today’s activity…</div></main></section>
+<section class="screen" id="screen-pulse"><main class="w-full max-w-3xl mx-auto px-margin-mobile md:px-margin-desktop pt-8 pb-20"><header class="text-center mb-stack-lg"><span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">A weekly pause</span><h1 class="font-display text-headline-lg md:text-display text-on-surface mt-2">Weekly pulse check</h1><p class="font-body-lg text-body-lg text-on-surface-variant mt-3">Notice what felt interesting, difficult, or worth changing. There are no right answers.</p></header><div class="flex justify-center mb-5"><button id="pulse-career-change" type="button" class="hidden nav-link border border-outline-variant px-6 py-3 rounded-full" data-screen="explore" data-career-change="true">Change career direction</button></div><form id="pulse-form" class="space-y-4"><section class="glass-card rounded-2xl p-stack-md"><label for="pulse-progress" class="block font-headline-md text-headline-md mb-3">How much of your plan did you try?</label><select id="pulse-progress" name="completion_amount" class="w-full bg-surface border border-outline-variant rounded-xl p-3" required><option value="">Choose one</option><option value="none">I did not get to it</option><option value="some">I tried part of it</option><option value="most">I tried most of it</option><option value="all">I tried everything I planned</option></select></section><section class="glass-card rounded-2xl p-stack-md"><label for="pulse-enjoyment" class="block font-headline-md text-headline-md mb-3">How did it feel?</label><select id="pulse-enjoyment" name="enjoyment" class="w-full bg-surface border border-outline-variant rounded-xl p-3" required><option value="">Choose one</option><option value="enjoyed">I enjoyed it</option><option value="mixed">Some parts were interesting</option><option value="unsure">I am not sure yet</option><option value="not_enjoyed">It was not for me</option></select></section><section class="glass-card rounded-2xl p-stack-md"><label for="pulse-difficulty" class="block font-headline-md text-headline-md mb-3">How challenging was it?</label><select id="pulse-difficulty" name="difficulty" class="w-full bg-surface border border-outline-variant rounded-xl p-3" required><option value="">Choose one</option><option value="easy">A little too easy</option><option value="comfortable">A good level</option><option value="challenging">Challenging but manageable</option><option value="too_hard">Too hard this week</option></select></section><section class="glass-card rounded-2xl p-stack-md"><label for="surprise-notes" class="block font-headline-md text-headline-md mb-3">What surprised you or stood out?</label><textarea id="surprise-notes" name="surprise_notes" maxlength="700" rows="3" class="w-full bg-surface border border-outline-variant rounded-xl p-3" placeholder="A small thing you noticed…"></textarea></section><section class="glass-card rounded-2xl p-stack-md"><label for="pulse-next-step" class="block font-headline-md text-headline-md mb-3">What would you like to do next?</label><select id="pulse-next-step" name="next_step_choice" class="w-full bg-surface border border-outline-variant rounded-xl p-3" required><option value="">Choose one</option><option value="continue">Keep exploring this path</option><option value="adjust">Adjust my next activity</option><option value="switch">Explore a different path</option></select></section><div id="pulse-status" class="hidden" role="status" aria-live="polite"></div><div class="flex justify-end"><button id="pulse-submit" type="submit" class="bg-primary text-on-primary font-label-md px-7 py-3 rounded-full shadow-md">Save weekly reflection</button></div></form><div id="pulse-history" class="mt-stack-lg"></div></main></section>
+<section class="screen" id="screen-plan"><main class="w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-8 pb-20"><header class="max-w-3xl mx-auto text-center mb-stack-lg"><span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">A flexible week</span><h1 class="font-display text-headline-lg md:text-display text-on-surface mt-2">Your weekly plan</h1><p class="font-body-lg text-body-lg text-on-surface-variant mt-3">Seven small, practical activities shaped around the direction you chose. Change course whenever you need.</p></header><div id="plan-status" class="max-w-3xl mx-auto mb-4" role="status" aria-live="polite"></div><div id="plan-content" class="max-w-3xl mx-auto space-y-4"><p class="text-center text-on-surface-variant">Loading your week…</p></div></main></section>
         <div class="screen" id="screen-journey">
             <div
                 class="flex flex-col items-center w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-8 pb-12">
@@ -1134,7 +460,7 @@
                 </section>
                 <section class="relative w-full max-w-4xl mx-auto mb-stack-lg">
                     <div class="timeline-line hidden md:block"></div>
-                    <div class="space-y-stack-lg relative">
+                    <div id="journey-content" class="space-y-stack-lg relative">
                         <!-- Week 1-2 -->
                         <div class="flex flex-col md:flex-row items-center md:items-start gap-stack-md w-full relative opacity-0 anim-fade-in-up"
                             style="animation-delay: 100ms;">
@@ -1281,176 +607,19 @@
                 <div class="flex justify-center mt-4">
                     <button
                         class="nav-link bg-primary text-white font-label-md text-label-md px-8 py-3 rounded-full shadow-md hover:bg-primary/90 active:scale-95 transition-all flex items-center gap-2"
-                        data-screen="pulse">
+                        data-screen="plan">
                         Take Weekly Pulse Check <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
                     </button>
                 </div>
             </div>
         </div>
-        <!-- SCREEN 6: WEEKLY PULSE CHECK -->
-        <div class="screen" id="screen-pulse">
-            <main class="max-w-3xl mx-auto px-margin-mobile md:px-0 pt-8 pb-16">
-                <div class="mb-stack-lg text-center space-y-stack-sm">
-                    <h1 class="font-display text-headline-lg md:text-display text-on-surface">Weekly Pulse Check</h1>
-                    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mx-auto">Take a deep breath.
-                        Reflect on the past week&#39;s journey to calibrate your direction.</p>
-                </div>
-                <form class="space-y-stack-lg" id="pulse-form">
-                    <section class="glass-card p-stack-md space-y-stack-sm rounded-xl">
-                        <div class="flex items-start gap-3">
-                            <span class="material-symbols-outlined filled-icon text-primary">sentiment_satisfied</span>
-                            <div>
-                                <h2 class="font-headline-md text-headline-md text-on-surface">How much did you enjoy
-                                    your primary focus this week?</h2>
-                                <p class="font-body-md text-body-md text-on-surface-variant mt-1">Consider moments of
-                                    flow versus friction.</p>
-                            </div>
-                        </div>
-                        <div class="pt-8 pb-4 px-2">
-                            <input class="w-full" id="enjoyment-slider" max="100" min="1" type="range" value="70" />
-                            <div class="flex justify-between mt-4 font-label-md text-label-md text-on-surface-variant">
-                                <span>High Friction</span><span>Deep Flow</span>
-                            </div>
-                        </div>
-                    </section>
-                    <section class="glass-card p-stack-md space-y-stack-sm rounded-xl">
-                        <div class="flex items-start gap-3">
-                            <span class="material-symbols-outlined filled-icon text-primary">terrain</span>
-                            <div>
-                                <h2 class="font-headline-md text-headline-md text-on-surface">How challenging was the
-                                    work?</h2>
-                                <p class="font-body-md text-body-md text-on-surface-variant mt-1">Reflect on the
-                                    cognitive load and emotional effort required.</p>
-                            </div>
-                        </div>
-                        <div class="pt-8 pb-4 px-2">
-                            <input class="w-full" id="difficulty-slider" max="100" min="1" type="range" value="40" />
-                            <div class="flex justify-between mt-4 font-label-md text-label-md text-on-surface-variant">
-                                <span>Too Easy</span><span>Overwhelming</span>
-                            </div>
-                        </div>
-                    </section>
-                    <section class="glass-card p-stack-md space-y-stack-sm rounded-xl">
-                        <div class="flex items-start gap-3">
-                            <span class="material-symbols-outlined filled-icon text-primary">flag</span>
-                            <div>
-                                <h2 class="font-headline-md text-headline-md text-on-surface">Journey Progress</h2>
-                                <p class="font-body-md text-body-md text-on-surface-variant mt-1">How far along are you
-                                    toward this week&#39;s intent?</p>
-                            </div>
-                        </div>
-                        <div class="grid grid-cols-5 gap-2 mt-6">
-                            <label class="cursor-pointer group"><input class="peer sr-only" name="progress" type="radio"
-                                    value="1" />
-                                <div
-                                    class="h-12 flex items-center justify-center rounded-lg border border-outline-variant peer-checked:bg-primary-container peer-checked:border-primary-container peer-checked:text-on-primary-container group-hover:bg-surface-container transition-colors text-center px-1">
-                                    <span class="font-label-sm text-label-sm leading-tight">Just Started</span>
-                                </div>
-                            </label>
-                            <label class="cursor-pointer group"><input class="peer sr-only" name="progress" type="radio"
-                                    value="2" />
-                                <div
-                                    class="h-12 flex items-center justify-center rounded-lg border border-outline-variant peer-checked:bg-primary-container peer-checked:border-primary-container peer-checked:text-on-primary-container group-hover:bg-surface-container transition-colors">
-                                    <span class="font-label-md text-label-md">Q1</span>
-                                </div>
-                            </label>
-                            <label class="cursor-pointer group"><input checked class="peer sr-only" name="progress"
-                                    type="radio" value="3" />
-                                <div
-                                    class="h-12 flex items-center justify-center rounded-lg border border-outline-variant peer-checked:bg-primary-container peer-checked:border-primary-container peer-checked:text-on-primary-container group-hover:bg-surface-container transition-colors">
-                                    <span class="font-label-md text-label-md">Halfway</span>
-                                </div>
-                            </label>
-                            <label class="cursor-pointer group"><input class="peer sr-only" name="progress" type="radio"
-                                    value="4" />
-                                <div
-                                    class="h-12 flex items-center justify-center rounded-lg border border-outline-variant peer-checked:bg-primary-container peer-checked:border-primary-container peer-checked:text-on-primary-container group-hover:bg-surface-container transition-colors">
-                                    <span class="font-label-md text-label-md">Q3</span>
-                                </div>
-                            </label>
-                            <label class="cursor-pointer group"><input class="peer sr-only" name="progress" type="radio"
-                                    value="5" />
-                                <div
-                                    class="h-12 flex items-center justify-center rounded-lg border border-outline-variant peer-checked:bg-primary-container peer-checked:border-primary-container peer-checked:text-on-primary-container group-hover:bg-surface-container transition-colors">
-                                    <span class="font-label-md text-label-md">Arrived</span>
-                                </div>
-                            </label>
-                        </div>
-                    </section>
-                    <section class="glass-card p-stack-md space-y-stack-sm rounded-xl">
-                        <div class="flex items-start gap-3">
-                            <span class="material-symbols-outlined filled-icon text-primary">lightbulb</span>
-                            <div class="w-full">
-                                <h2 class="font-headline-md text-headline-md text-on-surface">What surprised you?</h2>
-                                <p class="font-body-md text-body-md text-on-surface-variant mt-1 mb-4">A moment of
-                                    unexpected joy, a hidden roadblock, or a new insight.</p>
-                                <textarea id="surprise-notes"
-                                    class="w-full bg-surface border border-outline-variant rounded-xl p-4 font-body-md text-body-md text-on-surface focus:ring-2 focus:ring-primary focus:border-primary transition-shadow resize-none"
-                                    placeholder="I noticed that..." rows="4"></textarea>
-                            </div>
-                        </div>
-                    </section>
-                    <section class="glass-card p-stack-md space-y-stack-sm rounded-xl">
-                        <div class="flex items-start gap-3">
-                            <span class="material-symbols-outlined filled-icon text-primary">explore</span>
-                            <div class="w-full">
-                                <h2 class="font-headline-md text-headline-md text-on-surface">Looking ahead</h2>
-                                <p class="font-body-md text-body-md text-on-surface-variant mt-1 mb-6">Based on this
-                                    week, how do you want to proceed next week?</p>
-                                <div class="space-y-3">
-                                    <label
-                                        class="flex items-center p-4 border border-outline-variant rounded-xl cursor-pointer hover:bg-surface-container transition-colors has-[:checked]:bg-secondary-container has-[:checked]:border-primary">
-                                        <input checked
-                                            class="w-5 h-5 text-primary border-outline-variant focus:ring-primary"
-                                            name="next_step" type="radio" value="continue" />
-                                        <div class="ml-4"><span
-                                                class="font-label-md text-label-md text-on-surface block">Continue
-                                                path</span><span
-                                                class="font-body-md text-body-md text-on-surface-variant text-sm">Stay
-                                                the course, momentum is good.</span></div>
-                                    </label>
-                                    <label
-                                        class="flex items-center p-4 border border-outline-variant rounded-xl cursor-pointer hover:bg-surface-container transition-colors has-[:checked]:bg-secondary-container has-[:checked]:border-primary">
-                                        <input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary"
-                                            name="next_step" type="radio" value="variation" />
-                                        <div class="ml-4"><span
-                                                class="font-label-md text-label-md text-on-surface block">Try
-                                                variation</span><span
-                                                class="font-body-md text-body-md text-on-surface-variant text-sm">Small
-                                                adjustments needed for better alignment.</span></div>
-                                    </label>
-                                    <label
-                                        class="flex items-center p-4 border border-outline-variant rounded-xl cursor-pointer hover:bg-surface-container transition-colors has-[:checked]:bg-secondary-container has-[:checked]:border-primary">
-                                        <input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary"
-                                            name="next_step" type="radio" value="switch" />
-                                        <div class="ml-4"><span
-                                                class="font-label-md text-label-md text-on-surface block">Switch
-                                                path</span><span
-                                                class="font-body-md text-body-md text-on-surface-variant text-sm">Pivot
-                                                required. This direction is not serving me.</span></div>
-                                    </label>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
-                    <div class="pt-stack-sm pb-stack-lg flex justify-end">
-                        <button
-                            class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded-full hover:scale-95 transition-transform duration-200 shadow-md flex items-center gap-2"
-                            id="pulse-submit" type="button">
-                            <span>Log Reflection</span>
-                            <span class="material-symbols-outlined filled-icon text-sm">check_circle</span>
-                        </button>
-                    </div>
-                </form>
-            </main>
-        </div>
-    </main>
+        </main>
 
     <!-- SCREEN: PROFILE -->
     <div class="screen" id="screen-profile">
         <main class="w-full max-w-[600px] mx-auto px-margin-mobile md:px-margin-desktop pt-8 pb-20 relative">
             <h1 class="font-display text-display-sm text-on-surface mb-stack-md text-center">Your Profile</h1>
-            
+
             <div class="glass-card p-stack-lg rounded-[32px] flex flex-col items-center shadow-elevation-2">
                 <!-- Current Avatar Large -->
                 <div class="relative mb-stack-md group">
@@ -1488,27 +657,29 @@
                         <span class="material-symbols-outlined">upload</span> Upload from device
                     </button>
                 </div>
-                
+
                 <hr class="w-full border-outline-variant mb-stack-lg">
 
-                <div class="w-full mb-stack-md">
+                <form id="profile-form" class="w-full">
+<div class="w-full mb-stack-md">
                     <label for="profile-name-input" class="block font-label-md text-label-md text-on-surface-variant mb-2">Name</label>
                     <input type="text" id="profile-name-input" placeholder="Your Name" class="w-full bg-surface border border-outline-variant rounded-xl p-4 font-body-md text-body-md text-on-surface focus:ring-2 focus:ring-primary focus:border-primary transition-shadow">
                 </div>
-                
+
                 <div class="w-full mb-stack-lg">
                     <label for="profile-email-input" class="block font-label-md text-label-md text-on-surface-variant mb-2">Email</label>
                     <input type="text" id="profile-email-input" readonly class="w-full bg-surface-container border border-outline-variant rounded-xl p-4 font-body-md text-body-md text-on-surface-variant cursor-not-allowed">
                 </div>
-                
+
                 <div class="w-full mb-stack-md flex gap-4">
                     <button id="btn-save-profile" class="flex-1 bg-primary text-on-primary py-3 rounded-full font-label-md text-label-md transition-colors hover:bg-primary/90">
                         Save Changes
                     </button>
                 </div>
-                
-                <div class="w-full">
-                    <button id="profile-btn-logout" class="w-full text-error hover:bg-error-container/20 py-3 rounded-full font-label-md text-label-md transition-colors flex items-center justify-center gap-2 border border-transparent hover:border-error/30">
+
+                <div id="profile-message" class="hidden" role="status"></div></form>
+<div class="w-full">
+                    <button id="profile-btn-logout" type="button" class="w-full text-error hover:bg-error-container/20 py-3 rounded-full font-label-md text-label-md transition-colors flex items-center justify-center gap-2 border border-transparent hover:border-error/30">
                         <span class="material-symbols-outlined">logout</span> Log Out
                     </button>
                 </div>
@@ -1520,9 +691,14 @@
     <nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 md:hidden bg-surface/90 backdrop-blur-lg rounded-t-2xl shadow-[0_-8px_30px_rgb(0,0,0,0.04)]"
         id="bottom-nav">
         <a class="mobile-nav-btn flex flex-col items-center justify-center text-on-surface-variant transition-all rounded-lg p-2 w-14 cursor-pointer"
-            data-screen="direction">
+            data-screen="chat">
+            <span class="material-symbols-outlined mb-1">forum</span>
+            <span class="font-label-sm text-label-sm">Chat</span>
+        </a>
+        <a class="mobile-nav-btn flex flex-col items-center justify-center text-on-surface-variant transition-all rounded-lg p-2 w-14 cursor-pointer"
+            data-screen="explore">
             <span class="material-symbols-outlined mb-1">explore</span>
-            <span class="font-label-sm text-label-sm">Direction</span>
+            <span class="font-label-sm text-label-sm">Explore</span>
         </a>
         <a class="mobile-nav-btn flex flex-col items-center justify-center text-on-surface-variant transition-all rounded-lg p-2 w-14 cursor-pointer"
             data-screen="plan">
@@ -1546,339 +722,7 @@
         </a>
     </nav>
 
-    <script>
-        // ── Router ────────────────────────────────────────────────
-        const SCREENS = ['onboarding', 'direction', 'plan', 'log', 'pulse', 'journey', 'auth', 'profile'];
-        let currentScreen = 'onboarding';
-        let screenHistory = [];
 
-        window.goTo = function goTo(key, isBack = false) {
-            if (!SCREENS.includes(key)) return;
-            if (!isBack && currentScreen && currentScreen !== key) {
-                screenHistory.push(currentScreen);
-            }
-            document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
-            const el = document.getElementById('screen-' + key);
-            if (el) { el.classList.add('active'); }
-            window.scrollTo(0, 0);
-            currentScreen = key;
-            window.currentScreen = currentScreen;
-            
-            if (key === 'direction' && window.checkDirectionState) {
-                window.checkDirectionState();
-            }
-
-            const btnBack = document.getElementById('btn-back');
-            if (btnBack) {
-                if (screenHistory.length > 0 && key !== 'onboarding') {
-                    btnBack.classList.remove('hidden');
-                } else {
-                    btnBack.classList.add('hidden');
-                }
-            }
-
-            const isOnboarding = key === 'onboarding';
-            document.getElementById('desktop-nav').style.opacity = isOnboarding ? '0' : '1';
-            document.getElementById('desktop-nav').style.pointerEvents = isOnboarding ? 'none' : '';
-            document.getElementById('bottom-nav').style.display = isOnboarding ? 'none' : '';
-
-            // Desktop nav active state
-            document.querySelectorAll('.nav-link[data-screen]').forEach(a => {
-                if (a.dataset.screen === key) {
-                    a.classList.add('text-primary', 'font-bold', 'border-b-2', 'border-primary');
-                    a.classList.remove('text-on-surface-variant');
-                } else {
-                    a.classList.remove('text-primary', 'font-bold', 'border-b-2', 'border-primary');
-                    a.classList.add('text-on-surface-variant');
-                }
-            });
-
-            // Mobile nav active state
-            document.querySelectorAll('.mobile-nav-btn').forEach(a => {
-                if (a.dataset.screen === key) {
-                    a.classList.add('nav-active', 'text-on-secondary-container');
-                    a.classList.remove('text-on-surface-variant');
-                } else {
-                    a.classList.remove('nav-active', 'text-on-secondary-container');
-                    a.classList.add('text-on-surface-variant');
-                }
-            });
-        }
-
-        // ── Click delegation ────────────────────────────────────
-        document.addEventListener('click', e => {
-            const btnBack = e.target.closest('#btn-back');
-            if (btnBack) {
-                e.preventDefault();
-                if (screenHistory.length > 0) {
-                    const prev = screenHistory.pop();
-                    window.goTo(prev, true);
-                }
-                return;
-            }
-            const btn = e.target.closest('[data-screen]');
-            if (btn) {
-                e.preventDefault();
-                
-                // If it's the continue button on the onboarding screen, save context
-                if (btn.id === 'btn-save-context') {
-                    const situationVal = document.getElementById('current-situation')?.value || '';
-                    if (window.saveUserContext && situationVal) {
-                        window.saveUserContext(situationVal, situationVal);
-                    }
-                }
-
-                // If it's a direction choice button, save direction to weekly_plans
-                if (btn.textContent.trim() === 'Choose this path') {
-                    const article = btn.closest('article');
-                    const directionTitle = article ? article.querySelector('h2').textContent.trim() : 'Unknown Direction';
-                    if (window.saveWeeklyPlanDirection) {
-                        window.saveWeeklyPlanDirection(directionTitle);
-                        
-                        // Update UI to locked state immediately
-                        const optionsView = document.getElementById('direction-options-view');
-                        const lockedView = document.getElementById('direction-locked-view');
-                        const lockedName = document.getElementById('locked-direction-name');
-                        if (optionsView && lockedView && lockedName) {
-                            optionsView.classList.add('hidden');
-                            lockedView.classList.remove('hidden');
-                            lockedView.classList.add('flex');
-                            lockedName.textContent = directionTitle;
-                        }
-                    }
-                    return; // Prevent automatic goTo(btn.dataset.screen)
-                }
-                window.goTo(btn.dataset.screen);
-            }
-        });
-
-        // ── Accordion ──────────────────────────────────────────
-        document.addEventListener('click', e => {
-            const btn = e.target.closest('.expand-btn');
-            if (!btn) return;
-            const content = btn.nextElementSibling;
-            const icon = btn.querySelector('.material-symbols-outlined');
-            if (!content) return;
-            content.classList.toggle('is-open');
-            icon.style.transform = content.classList.contains('is-open') ? 'rotate(180deg)' : '';
-        });
-
-        // ── Mark as tried ──────────────────────────────────────
-        document.getElementById('mark-tried-btn').addEventListener('click', function () {
-            this.classList.add('hidden');
-            const s = document.getElementById('tried-success');
-            s.classList.remove('hidden');
-            s.classList.add('flex');
-
-            // Update the weekly plan task when marked as tried
-            const taskDescElement = document.querySelector('#screen-plan h2');
-            const taskDesc = taskDescElement ? taskDescElement.textContent.trim() : '';
-            if (window.updateWeeklyPlanTask && taskDesc) {
-                window.updateWeeklyPlanTask(taskDesc);
-            }
-        });
-
-        // ── Daily Rhythm Calendar ──────────────────────────────
-        const calendar = document.getElementById('daily-rhythm-calendar');
-        if (calendar) {
-            const today = new Date();
-            const days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-            let html = '';
-            for (let i = -2; i <= 2; i++) {
-                const d = new Date(today);
-                d.setDate(today.getDate() + i);
-                const dayName = days[d.getDay()];
-                const dateNum = d.getDate();
-                const isToday = i === 0;
-
-                if (isToday) {
-                    html += `<div class="flex flex-col items-center p-stack-sm rounded-2xl bg-primary-container text-on-primary-container shadow-sm cursor-pointer scale-105 w-16 text-center">
-                        <span class="font-label-sm text-label-sm uppercase mb-1">${dayName}</span>
-                        <span class="font-headline-md text-headline-md font-bold">${dateNum}</span>
-                        <div class="w-1.5 h-1.5 rounded-full bg-primary mt-1"></div>
-                    </div>`;
-                } else {
-                    html += `<div class="flex flex-col items-center p-stack-sm rounded-2xl bg-surface-container-lowest text-on-surface-variant cursor-pointer hover:bg-surface-container-low transition-colors w-16 text-center">
-                        <span class="font-label-sm text-label-sm uppercase mb-1">${dayName}</span>
-                        <span class="font-headline-md text-headline-md">${dateNum}</span>
-                    </div>`;
-                }
-            }
-            calendar.innerHTML = html;
-        }
-
-        // ── Task buttons ───────────────────────────────────────
-        document.querySelectorAll('.task-btn').forEach(btn => {
-            btn.addEventListener('click', function (e) {
-                e.preventDefault();
-                const row = this.closest('.flex.gap-2');
-                if (!row) return;
-                row.querySelectorAll('.task-btn').forEach(b => {
-                    b.classList.remove('bg-primary', 'text-white', 'bg-secondary', 'text-white', 'bg-surface-variant', 'text-on-surface');
-                    b.classList.add('bg-surface-container-low', 'text-on-surface-variant');
-                });
-                const v = this.dataset.val;
-                this.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
-                if (v === 'done') this.classList.add('bg-primary', 'text-white');
-                else if (v === 'partly') this.classList.add('bg-secondary', 'text-white');
-                else if (v === 'skipped') this.classList.add('bg-surface-variant', 'text-on-surface');
-
-                if (window.saveDailyLogStatus) {
-                    window.saveDailyLogStatus(v);
-                }
-            });
-        });
-
-        // ── Add gentle intention ──────────────────────────────
-        const addIntentionBtn = document.getElementById('add-intention-btn');
-        const addIntentionForm = document.getElementById('add-intention-form');
-        const cancelIntentionBtn = document.getElementById('cancel-intention-btn');
-        const saveIntentionBtn = document.getElementById('save-intention-btn');
-
-        if (addIntentionBtn && addIntentionForm) {
-            addIntentionBtn.addEventListener('click', function (e) {
-                e.preventDefault();
-                this.classList.add('hidden');
-                addIntentionForm.classList.remove('hidden');
-            });
-
-            cancelIntentionBtn.addEventListener('click', function (e) {
-                e.preventDefault();
-                addIntentionForm.classList.add('hidden');
-                addIntentionBtn.classList.remove('hidden');
-                document.getElementById('intention-name').value = '';
-                document.getElementById('intention-desc').value = '';
-            });
-
-            saveIntentionBtn.addEventListener('click', function (e) {
-                e.preventDefault();
-                const name = document.getElementById('intention-name').value.trim() || 'New Intention';
-                const desc = document.getElementById('intention-desc').value.trim();
-
-                const customDayDiv = document.createElement('div');
-                customDayDiv.className = 'glass-card rounded-2xl p-4 flex flex-col items-start gap-4 transition-all duration-300 border-2 border-primary shadow-[0_0_20px_rgba(55,95,151,0.15)] relative overflow-hidden';
-                customDayDiv.innerHTML = `
-                    <h3 class="font-label-sm text-label-sm uppercase tracking-wider text-primary w-full border-b border-primary/20 pb-2 flex items-center justify-between">
-                        <span>Custom Intention</span>
-                    </h3>
-                    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 w-full">
-                        <div class="flex flex-col">
-                            <span class="font-body-lg text-on-surface font-medium">${name}</span>
-                            ${desc ? `<span class="text-sm text-on-surface-variant">${desc}</span>` : ''}
-                        </div>
-                        <div class="flex flex-wrap gap-2 justify-center sm:justify-end w-full sm:w-auto">
-                            <button class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-primary-container hover:text-on-primary-container transition-colors" data-val="done">Done</button>
-                            <button class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-secondary-container hover:text-on-secondary-container transition-colors" data-val="partly">Partly</button>
-                            <button class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-surface-container-highest transition-colors" data-val="skipped">Skipped</button>
-                            <button class="task-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm hover:bg-surface-container-highest transition-colors" data-val="skipped">Gently</button>
-                        </div>
-                    </div>
-                `;
-
-                customDayDiv.querySelectorAll('.task-btn').forEach(btn => {
-                    btn.addEventListener('click', function (ev) {
-                        ev.preventDefault();
-                        const row = this.closest('.flex.gap-4');
-                        if (!row) return;
-                        row.querySelectorAll('.task-btn').forEach(b => {
-                            b.classList.remove('bg-primary', 'text-white', 'bg-secondary', 'text-white', 'bg-surface-variant', 'text-on-surface');
-                            b.classList.add('bg-surface-container-low', 'text-on-surface-variant');
-                        });
-                        const v = this.dataset.val;
-                        this.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
-                        if (v === 'done') this.classList.add('bg-primary', 'text-white');
-                        else if (v === 'partly') this.classList.add('bg-secondary', 'text-white');
-                        else if (v === 'skipped') this.classList.add('bg-surface-variant', 'text-on-surface');
-                    });
-                });
-
-                addIntentionForm.insertAdjacentElement('beforebegin', customDayDiv);
-
-                addIntentionForm.classList.add('hidden');
-                addIntentionBtn.classList.remove('hidden');
-                document.getElementById('intention-name').value = '';
-                document.getElementById('intention-desc').value = '';
-            });
-        }
-
-        // ── Daily log submit ──────────────────────────────────────
-        const dailySubmitBtn = document.getElementById('daily-submit');
-        if (dailySubmitBtn) {
-            dailySubmitBtn.addEventListener('click', function (e) {
-                e.preventDefault();
-                this.innerHTML = '<span class="material-symbols-outlined filled-icon text-sm">check_circle</span> Saved!';
-                this.classList.add('opacity-75', 'pointer-events-none');
-                setTimeout(() => goTo('pulse'), 1200);
-            });
-        }
-
-        // ── Setup dynamic day compartments ──────────────────────────────
-        const currentDay = new Date().getDay();
-        let todayVal = currentDay === 0 ? 7 : currentDay;
-        document.querySelectorAll('.day-compartment').forEach(comp => {
-            const day = parseInt(comp.dataset.day);
-            const title = comp.querySelector('.day-title');
-            const badge = comp.querySelector('.today-badge');
-            const btnsContainer = comp.querySelector('.task-buttons-container');
-
-            if (day < todayVal) {
-                comp.classList.add('opacity-60', 'grayscale-[50%]', 'hover:grayscale-0', 'hover:opacity-100');
-            } else if (day === todayVal) {
-                comp.classList.add('border-2', 'border-primary', 'shadow-[0_0_20px_rgba(55,95,151,0.15)]', 'relative', 'overflow-hidden');
-                title.classList.remove('text-on-surface-variant', 'border-outline-variant/30');
-                title.classList.add('text-primary', 'border-primary/20');
-                badge.classList.remove('hidden');
-                comp.insertAdjacentHTML('afterbegin', '<div class="absolute inset-0 bg-primary/5 pointer-events-none"></div>');
-            } else {
-                comp.classList.add('opacity-50');
-                if (btnsContainer) btnsContainer.classList.add('opacity-50', 'pointer-events-none');
-            }
-        });
-
-        // ── Pulse submit ──────────────────────────────────────
-        const pulseSubmitBtn = document.getElementById('pulse-submit');
-        if (pulseSubmitBtn) {
-            pulseSubmitBtn.addEventListener('click', async function (e) {
-                e.preventDefault();
-                const selected = document.querySelector('input[name="next_step"]:checked')?.value;
-                this.innerHTML = '<span class="material-symbols-outlined filled-icon text-sm">check_circle</span> Saved!';
-                this.classList.add('opacity-75', 'pointer-events-none');
-
-                if (window.savePulseReflection) {
-                    await window.savePulseReflection(selected);
-                }
-                setTimeout(() => goTo('journey'), 1200);
-            });
-        }
-
-        // ── Auth Tabs ──────────────────────────────────────────
-        const tabLogin = document.getElementById('tab-login');
-        const tabSignup = document.getElementById('tab-signup');
-        const formLogin = document.getElementById('form-login');
-        const formSignup = document.getElementById('form-signup');
-
-        if (tabLogin && tabSignup) {
-            tabLogin.addEventListener('click', () => {
-                formLogin.classList.remove('hidden');
-                formSignup.classList.add('hidden');
-                tabLogin.classList.add('text-primary', 'border-primary');
-                tabLogin.classList.remove('text-on-surface-variant', 'border-transparent');
-                tabSignup.classList.add('text-on-surface-variant', 'border-transparent');
-                tabSignup.classList.remove('text-primary', 'border-primary');
-            });
-            tabSignup.addEventListener('click', () => {
-                formSignup.classList.remove('hidden');
-                formLogin.classList.add('hidden');
-                tabSignup.classList.add('text-primary', 'border-primary');
-                tabSignup.classList.remove('text-on-surface-variant', 'border-transparent');
-                tabLogin.classList.add('text-on-surface-variant', 'border-transparent');
-                tabLogin.classList.remove('text-primary', 'border-primary');
-            });
-        }
-
-        // ── Init ─────────────────────────────────────────────
-        goTo('onboarding');
-    </script>
     <script type="module" src="/auth.js"></script>
 </body>
 
