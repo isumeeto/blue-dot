@@ -181,15 +181,21 @@ document.addEventListener('DOMContentLoaded', () => {
         event.preventDefault();
         visible('login-error', false);
         const button = byId('btn-login');
+        const email = byId('login-email');
+        const password = byId('login-password');
+        if (!email || !password || !button) {
+            showMessage('login-error', 'The sign-in form did not load correctly. Refresh the page and try again.');
+            return;
+        }
         button.disabled = true;
         button.textContent = 'Signing in…';
         try {
             const { data, error } = await requireClient().auth.signInWithPassword({
-                email: byId('login-email').value.trim(),
-                password: byId('login-password').value,
+                email: email.value.trim(),
+                password: password.value,
             });
             if (error) throw error;
-            byId('login-password').value = '';
+            password.value = '';
             currentUser = data.user;
             setProfile(currentUser);
             void syncUserRecord(currentUser);
@@ -208,22 +214,30 @@ document.addEventListener('DOMContentLoaded', () => {
         event.preventDefault();
         visible('signup-error', false);
         visible('signup-success', false);
-        if (byId('signup-password').value !== byId('signup-confirm').value) {
+        const name = byId('signup-name');
+        const email = byId('signup-email');
+        const password = byId('signup-password');
+        const confirm = byId('signup-confirm');
+        const button = byId('btn-signup');
+        if (!email || !password || !confirm || !button) {
+            showMessage('signup-error', 'The sign-up form did not load correctly. Refresh the page and try again.');
+            return;
+        }
+        if (password.value !== confirm.value) {
             showMessage('signup-error', 'Those passwords do not match. Please try again.');
             return;
         }
-        const button = byId('btn-signup');
         button.disabled = true;
         button.textContent = 'Creating your account…';
         try {
             const { data, error } = await requireClient().auth.signUp({
-                email: byId('signup-email').value.trim(),
-                password: byId('signup-password').value,
-                options: { data: { display_name: byId('signup-name').value.trim() } },
+                email: email.value.trim(),
+                password: password.value,
+                options: { data: { display_name: name?.value.trim() || '' } },
             });
             if (error) throw error;
-            byId('signup-password').value = '';
-            byId('signup-confirm').value = '';
+            password.value = '';
+            confirm.value = '';
             if (data.session) {
                 currentUser = data.user;
                 setProfile(currentUser);
